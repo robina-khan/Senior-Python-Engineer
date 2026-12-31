@@ -81,7 +81,7 @@ with st.sidebar:
             help="Enter your Groq API key. It is not saved by this app.",
         ).strip()
 
-    st.caption("Model: `llama-3.0-8b-instant` · Temperature: `0.1`")
+    st.caption("Model: `llama-3.1-8b-instant` · Temperature: `0.1`")
     st.caption("Retrieval: top 4 chunks · Chunk size: 800 · Overlap: 100")
 
 
