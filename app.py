@@ -242,7 +242,7 @@ def generate_answer(
     client = Groq(api_key=api_key)
 
     response = client.chat.completions.create(
-        model="llama-3.0-8b-instant",
+        model="llama-3.1-8b-instant",
         temperature=0.1,
         messages=[
             {"role": "system", "content": SYSTEM_PROMPT},
